@@ -1447,7 +1447,7 @@
     "startDate": "2026-11-19",
     "endDate": "2026-12-28",
     "category": "신메뉴",
-    "daysLeft": 16,
+    "daysLeft": 15,
     "isNew": false,
     "ongoing": true
   },
@@ -1459,7 +1459,7 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-24",
     "category": "신메뉴",
-    "daysLeft": 74,
+    "daysLeft": 73,
     "isNew": true,
     "ongoing": true
   },
@@ -1471,7 +1471,7 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-14",
     "category": "신메뉴",
-    "daysLeft": 64,
+    "daysLeft": 63,
     "isNew": true,
     "ongoing": true
   },
@@ -1483,7 +1483,7 @@
     "startDate": "2026-11-28",
     "endDate": "2026-12-25",
     "category": "쿠폰·할인",
-    "daysLeft": 13,
+    "daysLeft": 12,
     "isNew": false,
     "ongoing": true
   },
@@ -1495,7 +1495,7 @@
     "startDate": "2026-11-25",
     "endDate": "2027-01-11",
     "category": "이벤트",
-    "daysLeft": 30,
+    "daysLeft": 29,
     "isNew": false,
     "ongoing": true
   },
@@ -1507,7 +1507,7 @@
     "startDate": "2026-11-25",
     "endDate": "2027-01-11",
     "category": "이벤트",
-    "daysLeft": 30,
+    "daysLeft": 29,
     "isNew": false,
     "ongoing": true
   },
@@ -1519,7 +1519,7 @@
     "startDate": "2026-11-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 19,
+    "daysLeft": 18,
     "isNew": false,
     "ongoing": true
   },
@@ -1531,7 +1531,7 @@
     "startDate": "2026-10-15",
     "endDate": "2026-12-15",
     "category": "신메뉴",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": false,
     "ongoing": true
   },
@@ -1543,7 +1543,7 @@
     "startDate": "2026-09-22",
     "endDate": "2027-03-05",
     "category": "신메뉴",
-    "daysLeft": 83,
+    "daysLeft": 82,
     "isNew": false,
     "ongoing": true
   },
@@ -1555,7 +1555,7 @@
     "startDate": "2026-10-20",
     "endDate": "2026-12-31",
     "category": "신메뉴",
-    "daysLeft": 19,
+    "daysLeft": 18,
     "isNew": false,
     "ongoing": true
   },
@@ -1567,7 +1567,7 @@
     "startDate": "2026-12-09",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 19,
+    "daysLeft": 18,
     "isNew": true,
     "ongoing": true
   },
@@ -1579,7 +1579,7 @@
     "startDate": "2026-12-09",
     "endDate": "2027-01-02",
     "category": "이벤트",
-    "daysLeft": 21,
+    "daysLeft": 20,
     "isNew": true,
     "ongoing": true
   },
@@ -1591,7 +1591,7 @@
     "startDate": "2026-11-18",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 19,
+    "daysLeft": 18,
     "isNew": false,
     "ongoing": true
   },
@@ -1603,7 +1603,7 @@
     "startDate": "2026-01-01",
     "endDate": "2028-01-08",
     "category": "이벤트",
-    "daysLeft": 392,
+    "daysLeft": 391,
     "isNew": false,
     "ongoing": true
   },
@@ -1615,7 +1615,7 @@
     "startDate": "2026-12-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 19,
+    "daysLeft": 18,
     "isNew": false,
     "ongoing": true
   },
@@ -1627,7 +1627,7 @@
     "startDate": "2026-11-18",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 19,
+    "daysLeft": 18,
     "isNew": false,
     "ongoing": true
   },
@@ -1639,7 +1639,7 @@
     "startDate": "2026-10-28",
     "endDate": "2027-10-31",
     "category": "이벤트",
-    "daysLeft": 323,
+    "daysLeft": 322,
     "isNew": false,
     "ongoing": true
   },
@@ -1651,7 +1651,7 @@
     "startDate": "2026-10-01",
     "endDate": "2027-10-31",
     "category": "콜라보·굿즈",
-    "daysLeft": 323,
+    "daysLeft": 322,
     "isNew": false,
     "ongoing": true
   },
@@ -1663,7 +1663,7 @@
     "startDate": "2026-09-08",
     "endDate": "2027-09-08",
     "category": "이벤트",
-    "daysLeft": 270,
+    "daysLeft": 269,
     "isNew": false,
     "ongoing": true
   },
@@ -1675,7 +1675,7 @@
     "startDate": "2026-05-19",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 19,
+    "daysLeft": 18,
     "isNew": false,
     "ongoing": true
   },
@@ -1687,7 +1687,7 @@
     "startDate": "2026-03-16",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 19,
+    "daysLeft": 18,
     "isNew": false,
     "ongoing": true
   },
@@ -1699,7 +1699,7 @@
     "startDate": "2026-11-23",
     "endDate": "2026-11-27",
     "category": "쿠폰·할인",
-    "daysLeft": -15,
+    "daysLeft": -16,
     "isNew": false,
     "ongoing": false
   },
@@ -1711,7 +1711,7 @@
     "startDate": "2026-11-19",
     "endDate": "2026-11-19",
     "category": "쿠폰·할인",
-    "daysLeft": -23,
+    "daysLeft": -24,
     "isNew": false,
     "ongoing": false
   },
@@ -1723,7 +1723,7 @@
     "startDate": "2026-11-10",
     "endDate": "2026-11-13",
     "category": "쿠폰·할인",
-    "daysLeft": -29,
+    "daysLeft": -30,
     "isNew": false,
     "ongoing": false
   },
