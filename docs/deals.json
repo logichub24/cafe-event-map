@@ -1333,6 +1333,18 @@
   },
   {
     "brand": "매머드커피",
+    "id": "매머드커피_133",
+    "title": "매머드커피 겨울신메뉴 3종 출시 (클래식 뱅쇼, 군고구마 프라페, 윈터 체리 초콜릿 프라페)",
+    "link": "https://mmthcoffee.com/sub/notice/view.html?noticeSeq=133",
+    "startDate": "2026-12-17",
+    "endDate": "",
+    "category": "신메뉴",
+    "daysLeft": null,
+    "isNew": true,
+    "ongoing": true
+  },
+  {
+    "brand": "매머드커피",
     "id": "매머드커피_132",
     "title": "매머드커피 디저트 5종 출시 (감자빵, 고구마빵, 초코바게트, 생크림 카스텔라 2종)",
     "link": "https://mmthcoffee.com/sub/notice/view.html?noticeSeq=132",
@@ -1428,27 +1440,15 @@
     "ongoing": true
   },
   {
-    "brand": "매머드커피",
-    "id": "매머드커피_123",
-    "title": "매머드커피 (ICE)아메리카노 가격 조정 안내",
-    "link": "https://mmthcoffee.com/sub/notice/view.html?noticeSeq=123",
-    "startDate": "2026-07-28",
-    "endDate": "",
+    "brand": "폴 바셋",
+    "id": "폴 바셋_4666",
+    "title": "[이벤트] 부산역 라마다점 오픈 이벤트",
+    "link": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4666",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-20",
     "category": "이벤트",
-    "daysLeft": null,
-    "isNew": false,
-    "ongoing": true
-  },
-  {
-    "brand": "엔제리너스",
-    "id": "엔제리너스_18486",
-    "title": "엔제리너스 크리스마스 신제품 출시 안내",
-    "link": "https://www.lotteeatz.com/event/main/selectEvent/18486",
-    "startDate": "2026-11-19",
-    "endDate": "2026-12-28",
-    "category": "신메뉴",
-    "daysLeft": 12,
-    "isNew": false,
+    "daysLeft": 3,
+    "isNew": true,
     "ongoing": true
   },
   {
@@ -1459,8 +1459,8 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-24",
     "category": "신메뉴",
-    "daysLeft": 70,
-    "isNew": true,
+    "daysLeft": 69,
+    "isNew": false,
     "ongoing": true
   },
   {
@@ -1471,8 +1471,8 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-14",
     "category": "신메뉴",
-    "daysLeft": 60,
-    "isNew": true,
+    "daysLeft": 59,
+    "isNew": false,
     "ongoing": true
   },
   {
@@ -1483,7 +1483,7 @@
     "startDate": "2026-11-28",
     "endDate": "2026-12-25",
     "category": "쿠폰·할인",
-    "daysLeft": 9,
+    "daysLeft": 8,
     "isNew": false,
     "ongoing": true
   },
@@ -1495,7 +1495,7 @@
     "startDate": "2026-11-25",
     "endDate": "2027-01-11",
     "category": "이벤트",
-    "daysLeft": 26,
+    "daysLeft": 25,
     "isNew": false,
     "ongoing": true
   },
@@ -1507,7 +1507,7 @@
     "startDate": "2026-11-25",
     "endDate": "2027-01-11",
     "category": "이벤트",
-    "daysLeft": 26,
+    "daysLeft": 25,
     "isNew": false,
     "ongoing": true
   },
@@ -1519,7 +1519,7 @@
     "startDate": "2026-11-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 15,
+    "daysLeft": 14,
     "isNew": false,
     "ongoing": true
   },
@@ -1531,7 +1531,7 @@
     "startDate": "2026-09-22",
     "endDate": "2027-03-05",
     "category": "신메뉴",
-    "daysLeft": 79,
+    "daysLeft": 78,
     "isNew": false,
     "ongoing": true
   },
@@ -1543,7 +1543,7 @@
     "startDate": "2026-10-20",
     "endDate": "2026-12-31",
     "category": "신메뉴",
-    "daysLeft": 15,
+    "daysLeft": 14,
     "isNew": false,
     "ongoing": true
   },
@@ -1555,7 +1555,7 @@
     "startDate": "2026-12-09",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 15,
+    "daysLeft": 14,
     "isNew": false,
     "ongoing": true
   },
@@ -1567,7 +1567,7 @@
     "startDate": "2026-12-09",
     "endDate": "2027-01-02",
     "category": "이벤트",
-    "daysLeft": 17,
+    "daysLeft": 16,
     "isNew": false,
     "ongoing": true
   },
@@ -1579,7 +1579,7 @@
     "startDate": "2026-11-18",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 15,
+    "daysLeft": 14,
     "isNew": false,
     "ongoing": true
   },
@@ -1591,20 +1591,8 @@
     "startDate": "2026-01-01",
     "endDate": "2028-01-08",
     "category": "이벤트",
-    "daysLeft": 388,
+    "daysLeft": 387,
     "isNew": false,
-    "ongoing": true
-  },
-  {
-    "brand": "공차",
-    "id": "공차_MTLsm5QgMTbsnbwg",
-    "title": "12월 16일 공차데이! 토핑 무료",
-    "link": "https://www.gong-cha.co.kr/brand/content/eventlist?scroll=y",
-    "startDate": "2026-12-16",
-    "endDate": "2026-12-16",
-    "category": "쿠폰·할인",
-    "daysLeft": 0,
-    "isNew": true,
     "ongoing": true
   },
   {
@@ -1615,7 +1603,7 @@
     "startDate": "2026-12-15",
     "endDate": "2026-12-18",
     "category": "쿠폰·할인",
-    "daysLeft": 2,
+    "daysLeft": 1,
     "isNew": true,
     "ongoing": true
   },
@@ -1627,7 +1615,7 @@
     "startDate": "2026-12-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 15,
+    "daysLeft": 14,
     "isNew": false,
     "ongoing": true
   },
@@ -1639,7 +1627,7 @@
     "startDate": "2026-11-18",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 15,
+    "daysLeft": 14,
     "isNew": false,
     "ongoing": true
   },
@@ -1651,7 +1639,7 @@
     "startDate": "2026-10-28",
     "endDate": "2027-10-31",
     "category": "이벤트",
-    "daysLeft": 319,
+    "daysLeft": 318,
     "isNew": false,
     "ongoing": true
   },
@@ -1663,7 +1651,7 @@
     "startDate": "2026-10-01",
     "endDate": "2027-10-31",
     "category": "콜라보·굿즈",
-    "daysLeft": 319,
+    "daysLeft": 318,
     "isNew": false,
     "ongoing": true
   },
@@ -1675,7 +1663,7 @@
     "startDate": "2026-09-08",
     "endDate": "2027-09-08",
     "category": "이벤트",
-    "daysLeft": 266,
+    "daysLeft": 265,
     "isNew": false,
     "ongoing": true
   },
@@ -1687,7 +1675,7 @@
     "startDate": "2026-05-19",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 15,
+    "daysLeft": 14,
     "isNew": false,
     "ongoing": true
   },
@@ -1699,9 +1687,21 @@
     "startDate": "2026-03-16",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 15,
+    "daysLeft": 14,
     "isNew": false,
     "ongoing": true
+  },
+  {
+    "brand": "공차",
+    "id": "공차_MTLsm5QgMTbsnbwg",
+    "title": "12월 16일 공차데이! 토핑 무료",
+    "link": "https://www.gong-cha.co.kr/brand/content/eventlist?scroll=y",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-16",
+    "category": "쿠폰·할인",
+    "daysLeft": -1,
+    "isNew": true,
+    "ongoing": false
   },
   {
     "brand": "공차",
@@ -1711,7 +1711,7 @@
     "startDate": "2026-11-23",
     "endDate": "2026-11-27",
     "category": "쿠폰·할인",
-    "daysLeft": -19,
+    "daysLeft": -20,
     "isNew": false,
     "ongoing": false
   },
@@ -1820,6 +1820,18 @@
     "endDate": "",
     "category": "이벤트",
     "daysLeft": null,
+    "isNew": false,
+    "ongoing": true
+  },
+  {
+    "brand": "엔제리너스",
+    "id": "엔제리너스_18486",
+    "title": "엔제리너스 크리스마스 신제품 출시 안내",
+    "link": "https://www.lotteeatz.com/event/main/selectEvent/18486",
+    "startDate": "2026-11-19",
+    "endDate": "2026-12-28",
+    "category": "신메뉴",
+    "daysLeft": 12,
     "isNew": false,
     "ongoing": true
   },
