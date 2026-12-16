@@ -1,6 +1,30 @@
 [
   {
     "brand": "스타벅스",
+    "id": "스타벅스_6759",
+    "title": "옐로우 나수 각인 서비스 론칭",
+    "link": "https://www.starbucks.co.kr/whats_new/newsView.do?seq=6759",
+    "startDate": "",
+    "endDate": "",
+    "category": "이벤트",
+    "daysLeft": null,
+    "isNew": false,
+    "ongoing": true
+  },
+  {
+    "brand": "스타벅스",
+    "id": "스타벅스_6741",
+    "title": "리저브 논알코올 위스키 배럴 에이지드 콜드 브루 출시",
+    "link": "https://www.starbucks.co.kr/whats_new/newsView.do?seq=6741",
+    "startDate": "",
+    "endDate": "",
+    "category": "신메뉴",
+    "daysLeft": null,
+    "isNew": false,
+    "ongoing": true
+  },
+  {
+    "brand": "스타벅스",
     "id": "스타벅스_6757",
     "title": "비즈몰에서 만나는 더 특별한 혜택",
     "link": "https://www.starbucks.co.kr/whats_new/newsView.do?seq=6757",
@@ -576,30 +600,6 @@
     "ongoing": true
   },
   {
-    "brand": "스타벅스",
-    "id": "스타벅스_6644",
-    "title": "마이컵스타 이벤트",
-    "link": "https://www.starbucks.co.kr/whats_new/newsView.do?seq=6644",
-    "startDate": "",
-    "endDate": "",
-    "category": "이벤트",
-    "daysLeft": null,
-    "isNew": false,
-    "ongoing": true
-  },
-  {
-    "brand": "스타벅스",
-    "id": "스타벅스_6649",
-    "title": "오텀 파머스 마켓 MD",
-    "link": "https://www.starbucks.co.kr/whats_new/newsView.do?seq=6649",
-    "startDate": "",
-    "endDate": "",
-    "category": "콜라보·굿즈",
-    "daysLeft": null,
-    "isNew": false,
-    "ongoing": true
-  },
-  {
     "brand": "메가MGC커피",
     "id": "메가MGC커피_730",
     "title": "[이벤트] 우주급 겨울 신메뉴 출시",
@@ -985,18 +985,6 @@
   },
   {
     "brand": "이디야커피",
-    "id": "이디야커피_462",
-    "title": "Happy Moondae Day",
-    "link": "https://www.ediya.com/contents/?tb_name=event&bbs_section=view&Ctg=&page=1&idx=462",
-    "startDate": "",
-    "endDate": "",
-    "category": "멤버십·앱",
-    "daysLeft": null,
-    "isNew": false,
-    "ongoing": true
-  },
-  {
-    "brand": "이디야커피",
     "id": "이디야커피_461",
     "title": "이디야 X 데못죽 콜라보 한눈에 보기",
     "link": "https://www.ediya.com/contents/?tb_name=event&bbs_section=view&Ctg=&page=1&idx=461",
@@ -1015,6 +1003,18 @@
     "startDate": "",
     "endDate": "",
     "category": "이벤트",
+    "daysLeft": null,
+    "isNew": false,
+    "ongoing": true
+  },
+  {
+    "brand": "이디야커피",
+    "id": "이디야커피_462",
+    "title": "Happy Moondae Day",
+    "link": "https://www.ediya.com/contents/?tb_name=event&bbs_section=view&Ctg=&page=1&idx=462",
+    "startDate": "",
+    "endDate": "",
+    "category": "멤버십·앱",
     "daysLeft": null,
     "isNew": false,
     "ongoing": true
@@ -1447,7 +1447,7 @@
     "startDate": "2026-11-19",
     "endDate": "2026-12-28",
     "category": "신메뉴",
-    "daysLeft": 13,
+    "daysLeft": 12,
     "isNew": false,
     "ongoing": true
   },
@@ -1459,7 +1459,7 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-24",
     "category": "신메뉴",
-    "daysLeft": 71,
+    "daysLeft": 70,
     "isNew": true,
     "ongoing": true
   },
@@ -1471,7 +1471,7 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-14",
     "category": "신메뉴",
-    "daysLeft": 61,
+    "daysLeft": 60,
     "isNew": true,
     "ongoing": true
   },
@@ -1483,7 +1483,7 @@
     "startDate": "2026-11-28",
     "endDate": "2026-12-25",
     "category": "쿠폰·할인",
-    "daysLeft": 10,
+    "daysLeft": 9,
     "isNew": false,
     "ongoing": true
   },
@@ -1495,7 +1495,7 @@
     "startDate": "2026-11-25",
     "endDate": "2027-01-11",
     "category": "이벤트",
-    "daysLeft": 27,
+    "daysLeft": 26,
     "isNew": false,
     "ongoing": true
   },
@@ -1507,7 +1507,7 @@
     "startDate": "2026-11-25",
     "endDate": "2027-01-11",
     "category": "이벤트",
-    "daysLeft": 27,
+    "daysLeft": 26,
     "isNew": false,
     "ongoing": true
   },
@@ -1519,19 +1519,7 @@
     "startDate": "2026-11-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 16,
-    "isNew": false,
-    "ongoing": true
-  },
-  {
-    "brand": "폴 바셋",
-    "id": "폴 바셋_4645",
-    "title": "[신제품] DEEP BLACK SESAME",
-    "link": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4645",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "category": "신메뉴",
-    "daysLeft": 0,
+    "daysLeft": 15,
     "isNew": false,
     "ongoing": true
   },
@@ -1543,7 +1531,7 @@
     "startDate": "2026-09-22",
     "endDate": "2027-03-05",
     "category": "신메뉴",
-    "daysLeft": 80,
+    "daysLeft": 79,
     "isNew": false,
     "ongoing": true
   },
@@ -1555,7 +1543,7 @@
     "startDate": "2026-10-20",
     "endDate": "2026-12-31",
     "category": "신메뉴",
-    "daysLeft": 16,
+    "daysLeft": 15,
     "isNew": false,
     "ongoing": true
   },
@@ -1567,8 +1555,8 @@
     "startDate": "2026-12-09",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 16,
-    "isNew": true,
+    "daysLeft": 15,
+    "isNew": false,
     "ongoing": true
   },
   {
@@ -1579,8 +1567,8 @@
     "startDate": "2026-12-09",
     "endDate": "2027-01-02",
     "category": "이벤트",
-    "daysLeft": 18,
-    "isNew": true,
+    "daysLeft": 17,
+    "isNew": false,
     "ongoing": true
   },
   {
@@ -1591,7 +1579,7 @@
     "startDate": "2026-11-18",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 16,
+    "daysLeft": 15,
     "isNew": false,
     "ongoing": true
   },
@@ -1603,8 +1591,20 @@
     "startDate": "2026-01-01",
     "endDate": "2028-01-08",
     "category": "이벤트",
-    "daysLeft": 389,
+    "daysLeft": 388,
     "isNew": false,
+    "ongoing": true
+  },
+  {
+    "brand": "공차",
+    "id": "공차_MTLsm5QgMTbsnbwg",
+    "title": "12월 16일 공차데이! 토핑 무료",
+    "link": "https://www.gong-cha.co.kr/brand/content/eventlist?scroll=y",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-16",
+    "category": "쿠폰·할인",
+    "daysLeft": 0,
+    "isNew": true,
     "ongoing": true
   },
   {
@@ -1615,7 +1615,7 @@
     "startDate": "2026-12-15",
     "endDate": "2026-12-18",
     "category": "쿠폰·할인",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": true,
     "ongoing": true
   },
@@ -1627,7 +1627,7 @@
     "startDate": "2026-12-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 16,
+    "daysLeft": 15,
     "isNew": false,
     "ongoing": true
   },
@@ -1639,7 +1639,7 @@
     "startDate": "2026-11-18",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 16,
+    "daysLeft": 15,
     "isNew": false,
     "ongoing": true
   },
@@ -1651,7 +1651,7 @@
     "startDate": "2026-10-28",
     "endDate": "2027-10-31",
     "category": "이벤트",
-    "daysLeft": 320,
+    "daysLeft": 319,
     "isNew": false,
     "ongoing": true
   },
@@ -1663,7 +1663,7 @@
     "startDate": "2026-10-01",
     "endDate": "2027-10-31",
     "category": "콜라보·굿즈",
-    "daysLeft": 320,
+    "daysLeft": 319,
     "isNew": false,
     "ongoing": true
   },
@@ -1675,7 +1675,7 @@
     "startDate": "2026-09-08",
     "endDate": "2027-09-08",
     "category": "이벤트",
-    "daysLeft": 267,
+    "daysLeft": 266,
     "isNew": false,
     "ongoing": true
   },
@@ -1687,7 +1687,7 @@
     "startDate": "2026-05-19",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 16,
+    "daysLeft": 15,
     "isNew": false,
     "ongoing": true
   },
@@ -1699,7 +1699,7 @@
     "startDate": "2026-03-16",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 16,
+    "daysLeft": 15,
     "isNew": false,
     "ongoing": true
   },
@@ -1711,19 +1711,7 @@
     "startDate": "2026-11-23",
     "endDate": "2026-11-27",
     "category": "쿠폰·할인",
-    "daysLeft": -18,
-    "isNew": false,
-    "ongoing": false
-  },
-  {
-    "brand": "공차",
-    "id": "공차_MTHsm5QgMTnsnbwg",
-    "title": "11월 19일 공차데이! 토핑 무료",
-    "link": "https://www.gong-cha.co.kr/brand/content/eventlist?scroll=y",
-    "startDate": "2026-11-19",
-    "endDate": "2026-11-19",
-    "category": "쿠폰·할인",
-    "daysLeft": -26,
+    "daysLeft": -19,
     "isNew": false,
     "ongoing": false
   },
