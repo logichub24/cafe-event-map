@@ -86,7 +86,7 @@
   {
     "brand": "스타벅스",
     "id": "스타벅스_6694",
-    "title": "MY STAR COFFEE가 전한 응원의 순간",
+    "title": "여러분의 MY STAR를 찾습니다",
     "link": "https://www.starbucks.co.kr/whats_new/newsView.do?seq=6694",
     "startDate": "",
     "endDate": "",
@@ -1441,13 +1441,25 @@
   },
   {
     "brand": "폴 바셋",
+    "id": "폴 바셋_4668",
+    "title": "[이벤트] 연말 일반 충전 이벤트",
+    "link": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4668",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-31",
+    "category": "시즌",
+    "daysLeft": 13,
+    "isNew": true,
+    "ongoing": true
+  },
+  {
+    "brand": "폴 바셋",
     "id": "폴 바셋_4666",
     "title": "[이벤트] 부산역 라마다점 오픈 이벤트",
     "link": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4666",
     "startDate": "2026-12-17",
     "endDate": "2026-12-20",
     "category": "이벤트",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": true,
     "ongoing": true
   },
@@ -1459,7 +1471,7 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-24",
     "category": "신메뉴",
-    "daysLeft": 69,
+    "daysLeft": 68,
     "isNew": false,
     "ongoing": true
   },
@@ -1471,7 +1483,7 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-14",
     "category": "신메뉴",
-    "daysLeft": 59,
+    "daysLeft": 58,
     "isNew": false,
     "ongoing": true
   },
@@ -1483,7 +1495,7 @@
     "startDate": "2026-11-28",
     "endDate": "2026-12-25",
     "category": "쿠폰·할인",
-    "daysLeft": 8,
+    "daysLeft": 7,
     "isNew": false,
     "ongoing": true
   },
@@ -1495,7 +1507,7 @@
     "startDate": "2026-11-25",
     "endDate": "2027-01-11",
     "category": "이벤트",
-    "daysLeft": 25,
+    "daysLeft": 24,
     "isNew": false,
     "ongoing": true
   },
@@ -1507,7 +1519,7 @@
     "startDate": "2026-11-25",
     "endDate": "2027-01-11",
     "category": "이벤트",
-    "daysLeft": 25,
+    "daysLeft": 24,
     "isNew": false,
     "ongoing": true
   },
@@ -1519,7 +1531,7 @@
     "startDate": "2026-11-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 14,
+    "daysLeft": 13,
     "isNew": false,
     "ongoing": true
   },
@@ -1531,7 +1543,7 @@
     "startDate": "2026-09-22",
     "endDate": "2027-03-05",
     "category": "신메뉴",
-    "daysLeft": 78,
+    "daysLeft": 77,
     "isNew": false,
     "ongoing": true
   },
@@ -1543,8 +1555,32 @@
     "startDate": "2026-10-20",
     "endDate": "2026-12-31",
     "category": "신메뉴",
-    "daysLeft": 14,
+    "daysLeft": 13,
     "isNew": false,
+    "ongoing": true
+  },
+  {
+    "brand": "폴 바셋",
+    "id": "폴 바셋_4670",
+    "title": "[동부이촌동점] 오픈 이벤트 (26.12.21~26.12.27)",
+    "link": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4670",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-27",
+    "category": "이벤트",
+    "daysLeft": 9,
+    "isNew": true,
+    "ongoing": true
+  },
+  {
+    "brand": "폴 바셋",
+    "id": "폴 바셋_4669",
+    "title": "[부산역 라마다점] 오픈 이벤트 (26.12.18~26.12.20)",
+    "link": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4669",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-20",
+    "category": "이벤트",
+    "daysLeft": 2,
+    "isNew": true,
     "ongoing": true
   },
   {
@@ -1555,43 +1591,7 @@
     "startDate": "2026-12-09",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 14,
-    "isNew": false,
-    "ongoing": true
-  },
-  {
-    "brand": "탐앤탐스",
-    "id": "탐앤탐스_279",
-    "title": "뮤지컬 <윌리엄과 윌리엄의 윌리엄들> 티켓 프로모션 (일부매장)",
-    "link": "https://www.tomntoms.com/event/279",
-    "startDate": "2026-12-09",
-    "endDate": "2027-01-02",
-    "category": "이벤트",
-    "daysLeft": 16,
-    "isNew": false,
-    "ongoing": true
-  },
-  {
-    "brand": "탐앤탐스",
-    "id": "탐앤탐스_277",
-    "title": "Thanks, Pretzel 캠페인 (일부매장)",
-    "link": "https://www.tomntoms.com/event/277",
-    "startDate": "2026-11-18",
-    "endDate": "2026-12-31",
-    "category": "이벤트",
-    "daysLeft": 14,
-    "isNew": false,
-    "ongoing": true
-  },
-  {
-    "brand": "탐앤탐스",
-    "id": "탐앤탐스_270",
-    "title": "매월 8일은 프레즐데이",
-    "link": "https://www.tomntoms.com/event/270",
-    "startDate": "2026-01-01",
-    "endDate": "2028-01-08",
-    "category": "이벤트",
-    "daysLeft": 387,
+    "daysLeft": 13,
     "isNew": false,
     "ongoing": true
   },
@@ -1603,7 +1603,7 @@
     "startDate": "2026-12-15",
     "endDate": "2026-12-18",
     "category": "쿠폰·할인",
-    "daysLeft": 1,
+    "daysLeft": 0,
     "isNew": true,
     "ongoing": true
   },
@@ -1615,7 +1615,7 @@
     "startDate": "2026-12-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 14,
+    "daysLeft": 13,
     "isNew": false,
     "ongoing": true
   },
@@ -1627,7 +1627,7 @@
     "startDate": "2026-11-18",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 14,
+    "daysLeft": 13,
     "isNew": false,
     "ongoing": true
   },
@@ -1639,7 +1639,7 @@
     "startDate": "2026-10-28",
     "endDate": "2027-10-31",
     "category": "이벤트",
-    "daysLeft": 318,
+    "daysLeft": 317,
     "isNew": false,
     "ongoing": true
   },
@@ -1651,7 +1651,7 @@
     "startDate": "2026-10-01",
     "endDate": "2027-10-31",
     "category": "콜라보·굿즈",
-    "daysLeft": 318,
+    "daysLeft": 317,
     "isNew": false,
     "ongoing": true
   },
@@ -1663,7 +1663,7 @@
     "startDate": "2026-09-08",
     "endDate": "2027-09-08",
     "category": "이벤트",
-    "daysLeft": 265,
+    "daysLeft": 264,
     "isNew": false,
     "ongoing": true
   },
@@ -1675,7 +1675,7 @@
     "startDate": "2026-05-19",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 14,
+    "daysLeft": 13,
     "isNew": false,
     "ongoing": true
   },
@@ -1687,7 +1687,7 @@
     "startDate": "2026-03-16",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 14,
+    "daysLeft": 13,
     "isNew": false,
     "ongoing": true
   },
@@ -1699,7 +1699,7 @@
     "startDate": "2026-12-16",
     "endDate": "2026-12-16",
     "category": "쿠폰·할인",
-    "daysLeft": -1,
+    "daysLeft": -2,
     "isNew": true,
     "ongoing": false
   },
@@ -1711,7 +1711,7 @@
     "startDate": "2026-11-23",
     "endDate": "2026-11-27",
     "category": "쿠폰·할인",
-    "daysLeft": -20,
+    "daysLeft": -21,
     "isNew": false,
     "ongoing": false
   },
@@ -1820,6 +1820,42 @@
     "endDate": "",
     "category": "이벤트",
     "daysLeft": null,
+    "isNew": false,
+    "ongoing": true
+  },
+  {
+    "brand": "탐앤탐스",
+    "id": "탐앤탐스_279",
+    "title": "뮤지컬 <윌리엄과 윌리엄의 윌리엄들> 티켓 프로모션 (일부매장)",
+    "link": "https://www.tomntoms.com/event/279",
+    "startDate": "2026-12-09",
+    "endDate": "2027-01-02",
+    "category": "이벤트",
+    "daysLeft": 16,
+    "isNew": false,
+    "ongoing": true
+  },
+  {
+    "brand": "탐앤탐스",
+    "id": "탐앤탐스_277",
+    "title": "Thanks, Pretzel 캠페인 (일부매장)",
+    "link": "https://www.tomntoms.com/event/277",
+    "startDate": "2026-11-18",
+    "endDate": "2026-12-31",
+    "category": "이벤트",
+    "daysLeft": 14,
+    "isNew": false,
+    "ongoing": true
+  },
+  {
+    "brand": "탐앤탐스",
+    "id": "탐앤탐스_270",
+    "title": "매월 8일은 프레즐데이",
+    "link": "https://www.tomntoms.com/event/270",
+    "startDate": "2026-01-01",
+    "endDate": "2028-01-08",
+    "category": "이벤트",
+    "daysLeft": 387,
     "isNew": false,
     "ongoing": true
   },
