@@ -1471,7 +1471,7 @@
     "startDate": "2026-12-18",
     "endDate": "2026-12-31",
     "category": "시즌",
-    "daysLeft": 9,
+    "daysLeft": 8,
     "isNew": true,
     "ongoing": true
   },
@@ -1483,7 +1483,31 @@
     "startDate": "2026-12-21",
     "endDate": "2026-12-23",
     "category": "이벤트",
-    "daysLeft": 1,
+    "daysLeft": 0,
+    "isNew": true,
+    "ongoing": true
+  },
+  {
+    "brand": "폴 바셋",
+    "id": "폴 바셋_4665",
+    "title": "[이벤트] 2026 e-stamp event 참여방법 안내",
+    "link": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4665",
+    "startDate": "2026-12-22",
+    "endDate": "2027-01-18",
+    "category": "이벤트",
+    "daysLeft": 26,
+    "isNew": true,
+    "ongoing": true
+  },
+  {
+    "brand": "폴 바셋",
+    "id": "폴 바셋_4664",
+    "title": "[이벤트] 2026 e-stamp event 리워드 안내",
+    "link": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4664",
+    "startDate": "2026-12-22",
+    "endDate": "2027-01-18",
+    "category": "이벤트",
+    "daysLeft": 26,
     "isNew": true,
     "ongoing": true
   },
@@ -1495,7 +1519,7 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-24",
     "category": "신메뉴",
-    "daysLeft": 64,
+    "daysLeft": 63,
     "isNew": false,
     "ongoing": true
   },
@@ -1507,7 +1531,7 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-14",
     "category": "신메뉴",
-    "daysLeft": 54,
+    "daysLeft": 53,
     "isNew": false,
     "ongoing": true
   },
@@ -1519,31 +1543,7 @@
     "startDate": "2026-11-28",
     "endDate": "2026-12-25",
     "category": "쿠폰·할인",
-    "daysLeft": 3,
-    "isNew": false,
-    "ongoing": true
-  },
-  {
-    "brand": "폴 바셋",
-    "id": "폴 바셋_4658",
-    "title": "[이벤트] 2026 e-stamp event 참여방법 안내",
-    "link": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4658",
-    "startDate": "2026-11-25",
-    "endDate": "2027-01-11",
-    "category": "이벤트",
-    "daysLeft": 20,
-    "isNew": false,
-    "ongoing": true
-  },
-  {
-    "brand": "폴 바셋",
-    "id": "폴 바셋_4657",
-    "title": "[이벤트] 2026 e-stamp event 리워드 안내",
-    "link": "https://www.baristapaulbassett.co.kr/whatsNews/event/View.pb?eventSeq=4657",
-    "startDate": "2026-11-25",
-    "endDate": "2027-01-11",
-    "category": "이벤트",
-    "daysLeft": 20,
+    "daysLeft": 2,
     "isNew": false,
     "ongoing": true
   },
@@ -1555,7 +1555,7 @@
     "startDate": "2026-11-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 9,
+    "daysLeft": 8,
     "isNew": false,
     "ongoing": true
   },
@@ -1567,7 +1567,7 @@
     "startDate": "2026-09-22",
     "endDate": "2027-03-05",
     "category": "신메뉴",
-    "daysLeft": 73,
+    "daysLeft": 72,
     "isNew": false,
     "ongoing": true
   },
@@ -1579,7 +1579,7 @@
     "startDate": "2026-10-20",
     "endDate": "2026-12-31",
     "category": "신메뉴",
-    "daysLeft": 9,
+    "daysLeft": 8,
     "isNew": false,
     "ongoing": true
   },
@@ -1591,7 +1591,7 @@
     "startDate": "2026-12-17",
     "endDate": "2026-12-27",
     "category": "이벤트",
-    "daysLeft": 5,
+    "daysLeft": 4,
     "isNew": true,
     "ongoing": true
   },
@@ -1603,7 +1603,7 @@
     "startDate": "2026-12-09",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 9,
+    "daysLeft": 8,
     "isNew": false,
     "ongoing": true
   },
@@ -1615,7 +1615,7 @@
     "startDate": "2026-12-09",
     "endDate": "2027-01-02",
     "category": "이벤트",
-    "daysLeft": 11,
+    "daysLeft": 10,
     "isNew": false,
     "ongoing": true
   },
@@ -1627,7 +1627,7 @@
     "startDate": "2026-11-18",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 9,
+    "daysLeft": 8,
     "isNew": false,
     "ongoing": true
   },
@@ -1639,7 +1639,7 @@
     "startDate": "2026-01-01",
     "endDate": "2028-01-08",
     "category": "이벤트",
-    "daysLeft": 382,
+    "daysLeft": 381,
     "isNew": false,
     "ongoing": true
   },
@@ -1651,7 +1651,7 @@
     "startDate": "2026-12-22",
     "endDate": "2026-12-24",
     "category": "쿠폰·할인",
-    "daysLeft": 2,
+    "daysLeft": 1,
     "isNew": true,
     "ongoing": true
   },
@@ -1663,7 +1663,7 @@
     "startDate": "2026-12-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 9,
+    "daysLeft": 8,
     "isNew": false,
     "ongoing": true
   },
@@ -1675,7 +1675,7 @@
     "startDate": "2026-12-22",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 9,
+    "daysLeft": 8,
     "isNew": true,
     "ongoing": true
   },
@@ -1687,7 +1687,7 @@
     "startDate": "2026-11-18",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 9,
+    "daysLeft": 8,
     "isNew": false,
     "ongoing": true
   },
@@ -1699,7 +1699,7 @@
     "startDate": "2026-10-28",
     "endDate": "2027-10-31",
     "category": "이벤트",
-    "daysLeft": 313,
+    "daysLeft": 312,
     "isNew": false,
     "ongoing": true
   },
@@ -1711,7 +1711,7 @@
     "startDate": "2026-10-01",
     "endDate": "2027-10-31",
     "category": "콜라보·굿즈",
-    "daysLeft": 313,
+    "daysLeft": 312,
     "isNew": false,
     "ongoing": true
   },
@@ -1723,7 +1723,7 @@
     "startDate": "2026-09-08",
     "endDate": "2027-09-08",
     "category": "이벤트",
-    "daysLeft": 260,
+    "daysLeft": 259,
     "isNew": false,
     "ongoing": true
   },
@@ -1735,7 +1735,7 @@
     "startDate": "2026-05-19",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 9,
+    "daysLeft": 8,
     "isNew": false,
     "ongoing": true
   },
@@ -1747,7 +1747,7 @@
     "startDate": "2026-03-16",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 9,
+    "daysLeft": 8,
     "isNew": false,
     "ongoing": true
   },
@@ -1759,8 +1759,8 @@
     "startDate": "2026-12-16",
     "endDate": "2026-12-16",
     "category": "쿠폰·할인",
-    "daysLeft": -6,
-    "isNew": true,
+    "daysLeft": -7,
+    "isNew": false,
     "ongoing": false
   },
   {
