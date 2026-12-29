@@ -1,6 +1,18 @@
 [
   {
     "brand": "스타벅스",
+    "id": "스타벅스_6773",
+    "title": "1월 1일, 뉴이어 숀더쉽 MD 출시",
+    "link": "https://www.starbucks.co.kr/whats_new/newsView.do?seq=6773",
+    "startDate": "",
+    "endDate": "",
+    "category": "신메뉴",
+    "daysLeft": null,
+    "isNew": false,
+    "ongoing": true
+  },
+  {
+    "brand": "스타벅스",
     "id": "스타벅스_6694",
     "title": "여러분의 MY STAR를 찾습니다",
     "link": "https://www.starbucks.co.kr/whats_new/newsView.do?seq=6694",
@@ -583,18 +595,6 @@
     "startDate": "",
     "endDate": "",
     "category": "멤버십·앱",
-    "daysLeft": null,
-    "isNew": false,
-    "ongoing": true
-  },
-  {
-    "brand": "스타벅스",
-    "id": "스타벅스_6652",
-    "title": "버터 카라멜 샌드 쿠키 출시",
-    "link": "https://www.starbucks.co.kr/whats_new/newsView.do?seq=6652",
-    "startDate": "",
-    "endDate": "",
-    "category": "신메뉴",
     "daysLeft": null,
     "isNew": false,
     "ongoing": true
@@ -1483,7 +1483,7 @@
     "startDate": "2026-12-18",
     "endDate": "2026-12-31",
     "category": "시즌",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": false,
     "ongoing": true
   },
@@ -1495,8 +1495,8 @@
     "startDate": "2026-12-22",
     "endDate": "2027-01-18",
     "category": "이벤트",
-    "daysLeft": 21,
-    "isNew": true,
+    "daysLeft": 20,
+    "isNew": false,
     "ongoing": true
   },
   {
@@ -1507,8 +1507,8 @@
     "startDate": "2026-12-22",
     "endDate": "2027-01-18",
     "category": "이벤트",
-    "daysLeft": 21,
-    "isNew": true,
+    "daysLeft": 20,
+    "isNew": false,
     "ongoing": true
   },
   {
@@ -1519,7 +1519,7 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-24",
     "category": "신메뉴",
-    "daysLeft": 58,
+    "daysLeft": 57,
     "isNew": false,
     "ongoing": true
   },
@@ -1531,7 +1531,7 @@
     "startDate": "2026-12-10",
     "endDate": "2027-02-14",
     "category": "신메뉴",
-    "daysLeft": 48,
+    "daysLeft": 47,
     "isNew": false,
     "ongoing": true
   },
@@ -1543,7 +1543,7 @@
     "startDate": "2026-11-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": false,
     "ongoing": true
   },
@@ -1555,7 +1555,7 @@
     "startDate": "2026-09-22",
     "endDate": "2027-03-05",
     "category": "신메뉴",
-    "daysLeft": 67,
+    "daysLeft": 66,
     "isNew": false,
     "ongoing": true
   },
@@ -1567,7 +1567,7 @@
     "startDate": "2026-10-20",
     "endDate": "2026-12-31",
     "category": "신메뉴",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": false,
     "ongoing": true
   },
@@ -1579,7 +1579,7 @@
     "startDate": "2026-12-09",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": false,
     "ongoing": true
   },
@@ -1591,7 +1591,7 @@
     "startDate": "2026-12-09",
     "endDate": "2027-01-02",
     "category": "이벤트",
-    "daysLeft": 5,
+    "daysLeft": 4,
     "isNew": false,
     "ongoing": true
   },
@@ -1603,7 +1603,7 @@
     "startDate": "2026-11-18",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": false,
     "ongoing": true
   },
@@ -1615,7 +1615,7 @@
     "startDate": "2026-01-01",
     "endDate": "2028-01-08",
     "category": "이벤트",
-    "daysLeft": 376,
+    "daysLeft": 375,
     "isNew": false,
     "ongoing": true
   },
@@ -1627,7 +1627,7 @@
     "startDate": "2026-12-01",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": false,
     "ongoing": true
   },
@@ -1639,8 +1639,8 @@
     "startDate": "2026-12-22",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 3,
-    "isNew": true,
+    "daysLeft": 2,
+    "isNew": false,
     "ongoing": true
   },
   {
@@ -1651,7 +1651,7 @@
     "startDate": "2026-11-18",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": false,
     "ongoing": true
   },
@@ -1663,7 +1663,7 @@
     "startDate": "2026-10-28",
     "endDate": "2027-10-31",
     "category": "이벤트",
-    "daysLeft": 307,
+    "daysLeft": 306,
     "isNew": false,
     "ongoing": true
   },
@@ -1675,7 +1675,7 @@
     "startDate": "2026-10-01",
     "endDate": "2027-10-31",
     "category": "콜라보·굿즈",
-    "daysLeft": 307,
+    "daysLeft": 306,
     "isNew": false,
     "ongoing": true
   },
@@ -1687,7 +1687,7 @@
     "startDate": "2026-09-08",
     "endDate": "2027-09-08",
     "category": "이벤트",
-    "daysLeft": 254,
+    "daysLeft": 253,
     "isNew": false,
     "ongoing": true
   },
@@ -1699,7 +1699,7 @@
     "startDate": "2026-05-19",
     "endDate": "2026-12-31",
     "category": "이벤트",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": false,
     "ongoing": true
   },
@@ -1711,7 +1711,7 @@
     "startDate": "2026-03-16",
     "endDate": "2026-12-31",
     "category": "쿠폰·할인",
-    "daysLeft": 3,
+    "daysLeft": 2,
     "isNew": false,
     "ongoing": true
   },
@@ -1723,8 +1723,8 @@
     "startDate": "2026-12-22",
     "endDate": "2026-12-24",
     "category": "쿠폰·할인",
-    "daysLeft": -4,
-    "isNew": true,
+    "daysLeft": -5,
+    "isNew": false,
     "ongoing": false
   },
   {
@@ -1735,7 +1735,7 @@
     "startDate": "2026-12-16",
     "endDate": "2026-12-16",
     "category": "쿠폰·할인",
-    "daysLeft": -12,
+    "daysLeft": -13,
     "isNew": false,
     "ongoing": false
   },
